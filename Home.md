@@ -1,0 +1,1 @@
+This wiki is mainly used for discussing ideas, not for documentation.
