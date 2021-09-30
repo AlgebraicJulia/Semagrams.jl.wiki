@@ -12,4 +12,4 @@ Layouting has a query syntax for expressing queries to an acset.
 
 ACSet schemas themselves also must be defined in GramScript, along with morphisms between them. In theory, this may allow us to type-check acset mutation code, though this is not a requirement.
 
-GramScript is going to look roughly like julia, with infix operators, function calls with parentheses, and language constructs deliminated by `<construct>...end` blocks. Also like julia, the syntax will map transparently into a lisp.
+GramScript is going to look roughly like Julia, with infix operators, function calls with parentheses, and language constructs deliminated by `<construct>...end` blocks. Also like julia, the syntax will map transparently into a lisp.
