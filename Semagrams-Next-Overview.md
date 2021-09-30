@@ -8,9 +8,9 @@ We also take a more principled approach to drawing. For each object in the schem
 
 However these drawings are more than simple pictures, they also will include "handles". These handles can be clicked or dragged, and upon clicking or dragging, they update attributes of the part that they are attached to.
 
-The first domain-specific language in Semagrams Next is a domain-specific language for these drawing functions, including the handles. For now, we call this DrawLang.
+The first domain-specific language in Semagrams Next is a domain-specific language for these drawing functions, including the handles. For now, we call this [DrawLang](DrawLang)
 
-The second domain-specific language in Semagrams is a language for *mutating* acsets. The idea is that snippets of this domain-specific language will be bound to key presses, enabling custom-built keymappings for different acsets. Additionally, this domain-specific language will provide facilities for communication with an external process, and facilities for user input through user-interface elements, like pop-up dialogues or forms. For now, we call this EditLang
+The second domain-specific language in Semagrams is a language for *mutating* acsets. The idea is that snippets of this domain-specific language will be bound to key presses, enabling custom-built keymappings for different acsets. Additionally, this domain-specific language will provide facilities for communication with an external process, and facilities for user input through user-interface elements, like pop-up dialogues or forms. For now, we call this EditLang.
 
 The final domain-specific language is a language for specifying "hooks" on an acset. Each hook has a query associated with it, and when an acset is modified, if the results of the query change then the hook is re-run. The most important purpose of this language is to facilitate automatic update of graphical parameters of the acset, so that, for instance, the wires between a specific source and target are always evenly spaced. However, hooks could be arbitrarily complex, for instance running a spring-based layout. Hooks will use EditLang internally for their bodies, but also will need to perform additional operations. Additionally, queries need to be specified. Thus hooks are their own language, which we call HookLang.
 
