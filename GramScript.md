@@ -20,7 +20,7 @@ schema Graph
   E(src::V, tgt::V)
 end
 
-entity Box(radius: Float)(center: Vector2{Float})
+sprite Box(radius: Float)(center: Vector2{Float})
   svg 
     draghandle circle(cx=center[0], cy=center[1], r=radius) 
       dragchange => do
@@ -30,7 +30,7 @@ entity Box(radius: Float)(center: Vector2{Float})
   end
 end
 
-entity Wire()(p1: Vector2{Float}, p2: Vector2{Float})
+sprite Wire()(p1: Vector2{Float}, p2: Vector2{Float})
   svg
     line(x1=p1[0], x2=p2[0], y1=p1[1], y2=p2[1])
   end
