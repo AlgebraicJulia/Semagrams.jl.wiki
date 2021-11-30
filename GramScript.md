@@ -59,3 +59,9 @@ editor BasicEditor(BasicGraph)
   end
 end
 ```
+
+# Alternatives
+
+It will have to be seen whether it makes more sense to have a lot of the functionality that I'm thinking about putting in GramScript in Scala instead. I'm now thinking that using external DSLs may hinder more than help, as creating a full-fledged programming language is hard.
+
+Then all but the most casual user would have to compile Scala code when creating new editors, but this isn't the end of the world.
