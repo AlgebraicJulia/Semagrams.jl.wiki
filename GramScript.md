@@ -24,7 +24,7 @@ entity Box(radius: Float)(center: Vector2{Float})
   svg 
     draghandle circle(cx=center[0], cy=center[1], r=radius) 
       dragchange => do
-        center := center + dragchange
+        center <- center + dragchange
       end
     end
   end
